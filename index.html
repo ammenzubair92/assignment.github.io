@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Collection</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    color: white;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 45px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to right, #000, #444);
+    color: white;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card button {
+    background: black;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.card button:hover {
+    background: gold;
+    color: black;
+}
+
+/* Sections */
+.section {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Button */
+.btn {
+    background: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+/* Footer */
+.contact {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="https://images.pexels.com/photos/19090/pexels-photo.jpg">
+        <h2>Aura Walk</h2>
+    </div>
+
+    <ul>
+        <li>Home</li>
+        <li>Collection</li>
+        <li>Order</li>
+        <li>Feedback</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Elegant Aura Walk </h1>
+    <p>Stylish | Comfortable | Trendy</p>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+
+    <!-- Cards with Price -->
+    <div class="card"><img src="https://images.pexels.com/photos/19090/pexels-photo.jpg"><h3>Classic Heels</h3><p class="price">Rs. 2500</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg"><h3>White Sneakers</h3><p class="price">Rs. 3200</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/267202/pexels-photo-267202.jpeg"><h3>Flat Sandals</h3><p class="price">Rs. 1800</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg"><h3>Joggers</h3><p class="price">Rs. 3000</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg"><h3>Casual Shoes</h3><p class="price">Rs. 2200</p><button>Buy Now</button></div>
+
+    <div class="card"><img src="https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg"><h3>Party Heels</h3><p class="price">Rs. 3500</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/1240892/pexels-photo-1240892.jpeg"><h3>Sport Sneakers</h3><p class="price">Rs. 4000</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/267301/pexels-photo-267301.jpeg"><h3>Soft Flats</h3><p class="price">Rs. 1500</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/1032110/pexels-photo-1032110.jpeg"><h3>Running Shoes</h3><p class="price">Rs. 3800</p><button>Buy Now</button></div>
+    <div class="card"><img src="https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg"><h3>Modern Casual</h3><p class="price">Rs. 2600</p><button>Buy Now</button></div>
+
+</div>
+
+<!-- Order Section -->
+<div class="section">
+    <h2>Place Your Order</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+
+    <select>
+        <option>Select Shoe</option>
+        <option>Heels</option>
+        <option>Sneakers</option>
+        <option>Flats</option>
+        <option>Joggers</option>
+    </select>
+
+    <input type="number" placeholder="Quantity">
+    <button class="btn">Order Now</button>
+</div>
+
+<!-- Feedback Section -->
+<div class="section">
+    <h2>Customer Feedback</h2>
+    <input type="text" placeholder="Your Name">
+    <textarea rows="4" placeholder="Write your feedback..."></textarea>
+    <button class="btn">Submit Feedback</button>
+</div>
+
+<!-- Contact -->
+<div class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: shoesstore@gmail.com</p>
+    <p>Phone: 03325956786</p>
+</div>
+
+</body>
+</html>
